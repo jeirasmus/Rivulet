@@ -487,6 +487,7 @@
 				en,
 				de,
 				el,
+				fi,
 				fr,
 				ru,
 				"zh-Hans",

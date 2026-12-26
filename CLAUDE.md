@@ -1,5 +1,11 @@
 # Rivulet - Claude Context
 
+## Temporary Finnish localization validation
+
+Finnish translations in `RivuletiOS/Localizable.xcstrings` have been context
+validated through `%@ pressed play` (`"%@ painoi toistoa"`). Continue
+validation after this key. Remove this section before opening the merge request.
+
 Rivulet is a tvOS and iOS media client for Plex, Jellyfin, Emby and IPTV. The primary surfaces (Home, Library, Search, Discover, Media Detail, the preview carousel, Person detail, Music, and the player chrome) are **UIKit**, as is Settings; SwiftUI remains for thin navigation shells and Live TV slots.
 
 **UIKit is the default. Do not add SwiftUI to a primary surface.** When you find SwiftUI in one, assume it is a leftover and check reachability before building on it.
